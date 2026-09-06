@@ -38,6 +38,17 @@ End-to-end customer churn analytics project combining **Python, SQL, scikit-lear
 - Developed model-based customer risk tiers and SQL retention segments
 - Built an interactive Tableau dashboard to communicate churn patterns and business recommendations
 
+### 📊 Revenue & Operations Analytics Platform
+[View Project](https://github.com/didemtoredi/revenue-operations-analytics)
+
+End-to-end revenue and operations analytics project using Python, SQL, Tableau, and time-series forecasting.
+
+- Processed 541,909 raw retail transaction records and built a cleaned analytical dataset of 536,641 transactions
+- Analyzed £10.64M in gross sales across 19,960 orders to evaluate revenue, customer, product, and geographic performance
+- Developed customer and cohort analytics, identifying that returning customers generated 88.3% of identified-customer revenue in November 2011
+- Built an executive Tableau dashboard covering KPIs, revenue trends, customer mix, product performance, and geographic performance
+- Compared forecasting approaches using expanding-window validation and improved MAPE from 19.16% with a naïve baseline to 15.40% using Holt exponential smoothing
+
 ## 📈 Other Projects
 
 ### [Clinical Procedure Performance Analysis](https://github.com/didemtoredi/clinical-procedures-analysis)
