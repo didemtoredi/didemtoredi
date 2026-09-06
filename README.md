@@ -26,7 +26,7 @@ I'm interested in **Data Analytics, Business Intelligence, and Data Science**, w
 - AWS
 - Quarto
 
-## 📊 Featured Project
+## 📊 Featured Projects
 
 ### [Customer Churn Prediction & Retention Analytics](https://github.com/didemtoredi/customer-churn-retention-analytics)
 
@@ -38,16 +38,17 @@ End-to-end customer churn analytics project combining **Python, SQL, scikit-lear
 - Developed model-based customer risk tiers and SQL retention segments
 - Built an interactive Tableau dashboard to communicate churn patterns and business recommendations
 
-### 📊 Revenue & Operations Analytics Platform
-[View Project](https://github.com/didemtoredi/revenue-operations-analytics)
+### [Revenue & Operations Analytics Platform](https://github.com/didemtoredi/revenue-operations-analytics)
 
-End-to-end revenue and operations analytics project using Python, SQL, Tableau, and time-series forecasting.
+End-to-end revenue and operations analytics project combining **Python, SQL, Tableau, and time-series forecasting** to analyze business performance and support operational decision-making.
 
-- Processed 541,909 raw retail transaction records and built a cleaned analytical dataset of 536,641 transactions
-- Analyzed £10.64M in gross sales across 19,960 orders to evaluate revenue, customer, product, and geographic performance
-- Developed customer and cohort analytics, identifying that returning customers generated 88.3% of identified-customer revenue in November 2011
-- Built an executive Tableau dashboard covering KPIs, revenue trends, customer mix, product performance, and geographic performance
-- Compared forecasting approaches using expanding-window validation and improved MAPE from 19.16% with a naïve baseline to 15.40% using Holt exponential smoothing
+- Processed **541,909 raw transaction records** into a cleaned analytical dataset of **536,641 transactions**
+- Analyzed **£10.64M in gross sales across 19,960 orders** to evaluate revenue, customer, product, and geographic performance
+- Found that returning customers generated **88.3% of identified-customer revenue in November 2011**
+- Identified that the **top 1% of customers generated 32.1% of identified-customer revenue**
+- Built an executive Tableau dashboard covering KPIs, revenue trends, customer mix, geographic performance, and product performance
+- Compared forecasting approaches using expanding-window validation, improving **MAPE from 19.16% to 15.40%** with Holt exponential smoothing
+
 
 ## 📈 Other Projects
 
